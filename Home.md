@@ -1,1 +1,1 @@
-Welcome to the 5e-house-rules wiki!
+Welcome to the 5e-house-rules wiki! [[Mechanics]]
